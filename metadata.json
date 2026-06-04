@@ -1,0 +1,6 @@
+{
+  "name": "QuickDrop",
+  "description": "Retro-Futuristic Glitch Art delivery platform combining Food & 5-Min Grocery with multiple user roles, drone tracking, and Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
